@@ -1,0 +1,1 @@
+This repository presents a snapshot of the work results of 2016's SWT2 project after the first two-week sprint. To provide the full picture of student work, all open branches have been merged into master. The merging may have introduced errors that were not present in the original work.
